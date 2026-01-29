@@ -1,6 +1,26 @@
-# Nuxt Minimal Starter
+IntelliToggle — Frontend Developer Assignment
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+Live URL:
+https://intelli-toggle-ten.vercel.app/
+
+Repository:
+https://github.com/SHIVAG33K/IntelliToggle
+
+Overview
+
+This project recreates the IntelliToggle homepage design from Figma using Nuxt 3, Vue 3, and TailwindCSS.
+The focus was on visual fidelity, responsive behavior, and clean component structure
+
+Tech Stack
+
+Nuxt 3
+Vue 3
+TailwindCSS
+
+visible differences
+- Minor font differences due to unavailable brand font.
+- Small spacing differences (~2–4px) in hero and AI sections.
+- Some icons and images are placeholders.
 
 ## Setup
 
@@ -10,14 +30,6 @@ Make sure to install dependencies:
 # npm
 npm install
 
-# pnpm
-pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
 ```
 
 ## Development Server
@@ -28,14 +40,6 @@ Start the development server on `http://localhost:3000`:
 # npm
 npm run dev
 
-# pnpm
-pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
 ```
 
 ## Production
@@ -46,14 +50,6 @@ Build the application for production:
 # npm
 npm run build
 
-# pnpm
-pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
 ```
 
 Locally preview production build:
@@ -62,14 +58,4 @@ Locally preview production build:
 # npm
 npm run preview
 
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
 ```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
